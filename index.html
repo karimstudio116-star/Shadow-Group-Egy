@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shadow Group | Hotel &amp; Touristic Project Equipment — Egypt</title>
+  <meta name="description" content="Shadow Group — Leading provider of professional commercial kitchen equipment, custom stainless-steel manufacturing, and bespoke hotel &amp; resort buffet counters in Egypt." />
+  <link rel="icon" type="image/png" href="assets/logo-light.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- =========================================================
+       STICKY NAVIGATION BAR
+       ========================================================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#showreel" class="nav-brand" aria-label="Shadow Group Home">
+        <img src="assets/logo-light.png" alt="Shadow Group Logo" class="nav-logo nav-logo--light" />
+        <img src="assets/logo-charcoal.png" alt="Shadow Group Logo" class="nav-logo nav-logo--dark" />
+        <div class="nav-brand-txt">
+          <span class="nav-brand-name">SHADOW GROUP</span>
+          <span class="nav-brand-sub" data-i18n="brandSub">Hotel &amp; Touristic Equipment</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main Navigation">
+        <a href="#showreel" class="nav-link active" data-i18n="navHome">Showreel</a>
+        <a href="#about" class="nav-link" data-i18n="navAbout">About</a>
+        <a href="#scope" class="nav-link" data-i18n="navScope">Scope of Work</a>
+        <a href="#projects" class="nav-link" data-i18n="navProjects">Projects</a>
+        <a href="#works" class="nav-link" data-i18n="navWorks">Our Works</a>
+        <a href="#services" class="nav-link" data-i18n="navServices">Services</a>
+        <a href="#contact" class="nav-link" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch Language">
+          <span class="lang-opt" data-lang="en">EN</span>
+          <span class="lang-opt" data-lang="ar">عربي</span>
+          <span class="lang-slider" id="langSlider"></span>
+        </button>
+
+        <a href="tel:+201556888143" class="btn btn-orange btn-nav-call">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span data-i18n="callNow">Call Now</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__backdrop" id="drawerBackdrop"></div>
+    <div class="mobile-drawer__panel">
+      <div class="mobile-drawer__head">
+        <img src="assets/logo-light.png" alt="Shadow Group" style="height:36px;" />
+        <button class="drawer-close" id="drawerClose" aria-label="Close Menu">&times;</button>
+      </div>
+      <div class="mobile-drawer__links">
+        <a href="#showreel" data-i18n="navHome">Showreel</a>
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#scope" data-i18n="navScope">Scope of Work</a>
+        <a href="#projects" data-i18n="navProjects">Projects</a>
+        <a href="#works" data-i18n="navWorks">Our Works</a>
+        <a href="#services" data-i18n="navServices">Services</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </div>
+      <div class="mobile-drawer__ctas">
+        <a href="tel:+201556888143" class="btn btn-orange btn-full" data-i18n="callPrimary">Call: 015 56888143</a>
+        <a href="https://wa.me/201556888143" target="_blank" rel="noopener" class="btn btn-outline-light btn-full" data-i18n="whatsappUs">WhatsApp Us</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       SECTION 1: CINEMATIC HORIZONTAL SHOWREEL HERO
+       ========================================================= -->
+  <section class="hero-showreel" id="showreel" aria-label="Shadow Group Showreel">
+    <!-- Signature Top-Right Orange Geometric Ribbon -->
+    <div class="hero-orange-ribbon"></div>
+
+    <!-- Draggable Horizontal Slides Viewport -->
+    <div class="reel-viewport" id="reelViewport">
+      <div class="reel-track" id="reelTrack">
+        <!-- Slides injected dynamically by app.js for clean bilingual synchronization -->
+      </div>
+    </div>
+
+    <!-- Persistent Architectural Overlay & Logo Identity -->
+    <div class="hero-overlay-content">
+      <div class="container hero-grid">
+        <div class="hero-capsule-wrap" aria-hidden="true">
+          <div class="hero-capsule">
+            <span class="hero-capsule__line"></span>
+          </div>
+        </div>
+
+        <div class="hero-copy">
+          <div class="hero-logo-pill">
+            <img src="assets/logo-light.png" alt="Shadow Group SG Logo" />
+            <div class="hero-logo-pill__meta">
+              <span class="hero-badge-dot"></span>
+              <span data-i18n="heroEyebrow">Hospitality &amp; Commercial Kitchens • Egypt</span>
+            </div>
+          </div>
+
+          <h1 class="hero-title" id="reelTitle"></h1>
+          <p class="hero-subtitle" id="reelSubtitle"></p>
+
+          <div class="hero-ctas">
+            <a href="tel:+201556888143" class="btn btn-orange btn-lg">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span data-i18n="heroCallBtn">Call 015 56888143</span>
+            </a>
+            <a href="https://wa.me/201556888143" target="_blank" rel="noopener" class="btn btn-glass btn-lg">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              <span data-i18n="heroWaBtn">WhatsApp Inquiry</span>
+            </a>
+            <a href="#works" class="btn btn-outline-light btn-lg" data-i18n="heroExploreBtn">Explore Our Works</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Showreel Control Dock + Thumbnail Rail -->
+      <div class="container reel-controls">
+        <div class="reel-controls__left">
+          <button class="reel-arrow" id="reelPrev" type="button" aria-label="Previous Slide">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button class="reel-arrow" id="reelNext" type="button" aria-label="Next Slide">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+          <button class="reel-arrow reel-play" id="reelPlayPause" type="button" aria-label="Pause or Play Showreel">
+            <svg id="iconPause" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>
+            <svg id="iconPlay" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="display:none;"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+          </button>
+          <div class="reel-counter">
+            <span id="reelCurrentNum">01</span>
+            <span class="reel-counter__sep">/</span>
+            <span id="reelTotalNum">07</span>
+          </div>
+          <span class="reel-gesture-hint" data-i18n="swipeHint">Swipe or drag slides</span>
+        </div>
+
+        <div class="reel-thumbs" id="reelThumbs" role="tablist" aria-label="Showreel Slides">
+          <!-- Thumbnails with animated progress bars injected by app.js -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Continuous Prestigious Hospitality Clients Marquee -->
+  <div class="clients-marquee" aria-label="Trusted Clients">
+    <div class="marquee-track" id="marqueeTrack">
+      <!-- Populated seamlessly by app.js -->
+    </div>
+  </div>
+
+  <!-- =========================================================
+       SECTION 2: ABOUT, VISION & MISSION (SMOOTH ANIMATED TABS)
+       ========================================================= -->
+  <section class="section section-white" id="about">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <div class="kicker-pill"><span data-i18n="aboutKicker">Who We Are</span></div>
+          <h2 class="section-title"><span data-i18n="aboutTitle1">ABOUT</span> <span class="text-orange" data-i18n="aboutTitle2">SHADOW GROUP</span></h2>
+        </div>
+
+        <!-- Animated Sliding Pill Tab Bar -->
+        <div class="pill-tabs" data-tab-group="aboutTabs" role="tablist">
+          <div class="pill-tabs__indicator"></div>
+          <button class="pill-tab active" data-tab="tab-company" role="tab" aria-selected="true" data-i18n="tabCompany">About Company</button>
+          <button class="pill-tab" data-tab="tab-vision" role="tab" aria-selected="false" data-i18n="tabVision">Our Vision</button>
+          <button class="pill-tab" data-tab="tab-mission" role="tab" aria-selected="false" data-i18n="tabMission">Our Mission</button>
+        </div>
+      </div>
+
+      <div class="about-layout reveal">
+        <!-- Left Interactive Tab Panels -->
+        <div class="about-panels">
+          <div class="tab-panel active" id="tab-company" role="tabpanel">
+            <p class="lead-orange" data-i18n="aboutLead">
+              Shadow Group is a leading provider of professional kitchen equipment and custom stainless-steel manufacturing serving hotels, resorts, restaurants, and catering projects throughout Egypt.
+            </p>
+            <p class="body-copy" data-i18n="aboutBody">
+              Our focus is to use our deep industry knowledge and local manufacturing experience to continuously elevate the quality, hygiene, and performance of commercial kitchen equipment manufactured in Egypt.
+            </p>
+            <div class="feature-callout" data-i18n="aboutCallout">
+              Serving five-star Red Sea resorts, hotels, restaurants, and Nile cruises with custom-engineered kitchens built for efficiency, hygiene, and lasting durability.
+            </div>
+            <div class="about-dual-photos">
+              <figure class="curved-photo curve-tl lightbox-trigger" data-lightbox-src="assets/p04_img19_obj106_736x736.jpg" data-caption-en="Main Kitchen Heavy-Duty Cooking Island" data-caption-ar="جزيرة طهي رئيسية للخدمة الشاقة">
+                <img src="assets/p04_img19_obj106_736x736.jpg" alt="Main Kitchen Island" class="crop-clean-p04" loading="lazy" />
+                <figcaption class="orange-glow-cap" data-i18n="capMainLine">Main Kitchen Lines</figcaption>
+              </figure>
+              <figure class="curved-photo curve-br lightbox-trigger" data-lightbox-src="assets/p05_img26_obj136_1024x683.jpg" data-caption-en="Commercial Ventilation Hoods & Cooking Systems" data-caption-ar="شفاطات التهوية وأنظمة المطبخ المتكاملة">
+                <img src="assets/p05_img26_obj136_1024x683.jpg" alt="Ventilation Systems" loading="lazy" />
+                <figcaption class="orange-glow-cap" data-i18n="capVentilation">Ventilation &amp; Systems</figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="tab-vision" role="tabpanel">
+            <div class="vm-badge-row">
+              <span class="circle-num">01</span>
+              <h3 data-i18n="visionHeading">Our Vision</h3>
+            </div>
+            <p class="lead-orange" data-i18n="visionLead">
+              To be Egypt’s most trusted name in professional kitchen equipment and stainless-steel manufacturing.
+            </p>
+            <p class="body-copy" data-i18n="visionBody">
+              Known for excellence, integrity, and customer-centered service, we envision a future where every commercial kitchen we build reflects operational efficiency, food safety, and smart ergonomic design.
+            </p>
+            <div class="values-row">
+              <div class="value-chip" data-i18n="val1">Excellence &amp; Integrity</div>
+              <div class="value-chip" data-i18n="val2">Efficiency &amp; Safety</div>
+              <div class="value-chip" data-i18n="val3">Smart Design</div>
+            </div>
+            <div class="about-dual-photos">
+              <figure class="curved-photo curve-tl lightbox-trigger" data-lightbox-src="assets/p03_img15_obj86_1133x755.jpg" data-caption-en="Modern Hospitality Standards" data-caption-ar="معايير الضيافة الفندقية الحديثة">
+                <img src="assets/p03_img15_obj86_1133x755.jpg" alt="Hospitality Architecture" loading="lazy" />
+                <figcaption class="orange-glow-cap" data-i18n="capStandards">Hospitality Standards</figcaption>
+              </figure>
+              <figure class="curved-photo curve-br lightbox-trigger" data-lightbox-src="assets/p09_img49_obj214_1600x1200.jpg" data-caption-en="Tropital Dahab Resort Dining Architecture" data-caption-ar="تصميم بوفيه منتجع تروبيتال دهب">
+                <img src="assets/p09_img49_obj214_1600x1200.jpg" alt="Resort Dining Hall" loading="lazy" />
+                <figcaption class="orange-glow-cap" data-i18n="capDiningArch">Dining Architecture</figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="tab-mission" role="tabpanel">
+            <div class="vm-badge-row">
+              <span class="circle-num circle-num--dark">02</span>
+              <h3 data-i18n="missionHeading">Our Mission</h3>
+            </div>
+            <p class="lead-orange" data-i18n="missionLead">
+              Delivering innovative, reliable, and customized kitchen solutions that empower Egypt’s hospitality industry.
+            </p>
+            <p class="body-copy" data-i18n="missionBody">
+              We aim to set the benchmark for quality, durability, and customer satisfaction in every project we undertake, backed by a steadfast commitment to service excellence and local Egyptian manufacturing expertise.
+            </p>
+            <div class="values-row">
+              <div class="value-chip" data-i18n="val4">Lasting Durability</div>
+              <div class="value-chip" data-i18n="val5">Local Expertise</div>
+              <div class="value-chip" data-i18n="val6">Customer Satisfaction</div>
+            </div>
+            <div class="about-dual-photos">
+              <figure class="curved-photo curve-tl lightbox-trigger" data-lightbox-src="assets/p03_img11_obj76_1469x980.jpg" data-caption-en="Long-Term Hospitality Partnerships" data-caption-ar="شراكات طويلة الأمد مع الفنادق والمنتجعات">
+                <img src="assets/p03_img11_obj76_1469x980.jpg" alt="Client Partnership" loading="lazy" />
+                <figcaption class="orange-glow-cap" data-i18n="capPartner">Trusted Partnerships</figcaption>
+              </figure>
+              <figure class="curved-photo curve-br lightbox-trigger" data-lightbox-src="assets/p04_img21_obj111_626x626.jpg" data-caption-en="Precision Local Stainless-Steel Manufacturing" data-caption-ar="دقة التصنيع المحلي للستانلس ستيل">
+                <img src="assets/p04_img21_obj111_626x626.jpg" alt="Stainless Steel Kitchen" loading="lazy" />
+                <figcaption class="orange-glow-cap" data-i18n="capLocalMfg">Local Craftsmanship</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Signature Charcoal + Orange Medallions + Orange Curved Card (Exact Profile DNA) -->
+        <div class="about-dark-card">
+          <div class="medallions-row">
+            <div class="medallion-item">
+              <div class="medallion-circle">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg>
+              </div>
+              <h4 data-i18n="pil1Title">Hospitality Specialists</h4>
+              <p data-i18n="pil1Desc">Tailored for 5-star hotels, resorts, restaurants &amp; Nile cruises.</p>
+            </div>
+            <div class="medallion-item">
+              <div class="medallion-circle">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+              </div>
+              <h4 data-i18n="pil2Title">Custom Fabrication</h4>
+              <p data-i18n="pil2Desc">Precision stainless-steel kitchens &amp; bespoke buffet counters.</p>
+            </div>
+            <div class="medallion-item">
+              <div class="medallion-circle">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <h4 data-i18n="pil3Title">Quality &amp; Support</h4>
+              <p data-i18n="pil3Desc">Full technical consultancy, spare parts &amp; engineering care.</p>
+            </div>
+          </div>
+
+          <div class="orange-curve-panel">
+            <h4 data-i18n="coreCapTitle">Core Hospitality Capabilities</h4>
+            <ul class="orange-cap-grid">
+              <li data-i18n="cap1">Electric &amp; Gas Cooking Lines</li>
+              <li data-i18n="cap2">Refrigerators &amp; Cold Rooms</li>
+              <li data-i18n="cap3">Stainless Tables &amp; Sinks</li>
+              <li data-i18n="cap4">Kitchen Ventilation Hoods</li>
+              <li data-i18n="cap5">Shelving, Cabinets &amp; Trolleys</li>
+              <li data-i18n="cap6">Hot, Cold &amp; Live Buffets</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 3: SCOPE OF WORK (CHARCOAL BANNER + INTERACTIVE CARDS)
+       ========================================================= -->
+  <section class="section section-scope" id="scope">
+    <div class="scope-dark-banner">
+      <div class="container scope-banner-inner reveal">
+        <div>
+          <div class="kicker-pill"><span data-i18n="scopeKicker">Core Capabilities &amp; Systems</span></div>
+          <h2 class="section-title section-title--white"><span data-i18n="scopeTitle1">SCOPE OF</span> <span class="text-orange" data-i18n="scopeTitle2">WORK</span></h2>
+          <p class="banner-sub" data-i18n="scopeSub">
+            From heavy-duty main hotel kitchens to bespoke backlit buffet counters — engineered, manufactured, and installed across Egypt.
+          </p>
+        </div>
+
+        <!-- Smooth Scope Filter Tabs -->
+        <div class="pill-tabs pill-tabs--dark" data-tab-group="scopeTabs" role="tablist">
+          <div class="pill-tabs__indicator"></div>
+          <button class="pill-tab active" data-scope-filter="all" role="tab" aria-selected="true" data-i18n="scopeAll">All Capabilities (06)</button>
+          <button class="pill-tab" data-scope-filter="kitchen" role="tab" aria-selected="false" data-i18n="scopeKitchen">Main Kitchen &amp; Systems</button>
+          <button class="pill-tab" data-scope-filter="buffet" role="tab" aria-selected="false" data-i18n="scopeBuffet">Bespoke Buffets</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="container scope-cards-overlap">
+      <div class="scope-cards-grid" id="scopeCardsGrid">
+        <!-- 6 Rich Scope Cards with Orange Number Medallions injected/managed smoothly -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 4: COMPANY PROJECTS + TROPITAL DAHAB DRAG CAROUSEL
+       ========================================================= -->
+  <section class="section section-charcoal" id="projects">
+    <div class="container">
+      <div class="projects-top-grid reveal">
+        <div>
+          <div class="kicker-pill"><span data-i18n="projKicker">Portfolio &amp; Track Record</span></div>
+          <h2 class="section-title section-title--white"><span data-i18n="projTitle1">TRUSTED BY LEADING</span> <span class="text-orange" data-i18n="projTitle2">HOTELS &amp; RESORTS</span></h2>
+          <p class="body-copy body-copy--light" data-i18n="projIntro">
+            Our name is synonymous with success and reliability. Shadow Group has delivered foodservice and buffet counter projects for a distinguished portfolio of hotels, resorts, restaurants, and Nile cruises across Egypt.
+          </p>
+
+          <div class="client-badges-grid" id="clientBadgesGrid">
+            <!-- 9 authentic client badges injected by app.js -->
+          </div>
+        </div>
+
+        <figure class="projects-feature-photo lightbox-trigger" data-lightbox-src="assets/p07_img37_obj174_1024x768.jpg" data-caption-en="Nile Cruise & Resort Deck — LED-Lit Outdoor Buffet Line" data-caption-ar="بوفيه خارجي مضاء بالليد — المراكب النيلية والمنتجعات">
+          <img src="assets/p07_img37_obj174_1024x768.jpg" alt="Nile Cruise Outdoor LED Buffet" loading="lazy" />
+          <figcaption class="orange-glow-cap" data-i18n="capNileCruise">Nile Cruise &amp; Resort Deck — LED-Lit Buffet</figcaption>
+          <span class="corner-orange-badge" data-i18n="egyptBadge">Egypt</span>
+        </figure>
+      </div>
+
+      <!-- Featured Project Drag-to-Scroll Showcase: Tropital Dahab Resort -->
+      <div class="dahab-showcase reveal">
+        <div class="dahab-head">
+          <div>
+            <div class="kicker-pill"><span data-i18n="dahabKicker">Featured Case Study</span></div>
+            <h3 class="dahab-title" data-i18n="dahabTitle">TROPITAL DAHAB RESORT — BUFFET &amp; LIVE COOKING LINE</h3>
+          </div>
+          <div class="dahab-controls">
+            <span class="drag-hint" data-i18n="dragGalleryHint">Drag or swipe gallery</span>
+            <button class="circle-arrow" id="dahabPrev" type="button" aria-label="Scroll Left">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <button class="circle-arrow" id="dahabNext" type="button" aria-label="Scroll Right">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="dahab-rail" id="dahabRail">
+          <!-- 10 High-Res Tropital Dahab Resort photos injected by app.js -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 5: OUR WORKS INTERACTIVE GALLERY (SMOOTH FILTER TABS)
+       ========================================================= -->
+  <section class="section section-light" id="works">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <div class="kicker-pill"><span data-i18n="worksKicker">Realized Installations &amp; Equipment</span></div>
+          <h2 class="section-title"><span data-i18n="worksTitle1">OUR</span> <span class="text-orange" data-i18n="worksTitle2">WORKS</span></h2>
+        </div>
+
+        <!-- Animated Sliding Pill Category Filter -->
+        <div class="pill-tabs" data-tab-group="worksTabs" role="tablist">
+          <div class="pill-tabs__indicator"></div>
+          <button class="pill-tab active" data-work-filter="all" role="tab" aria-selected="true" data-i18n="wfAll">All Works</button>
+          <button class="pill-tab" data-work-filter="buffet" role="tab" aria-selected="false" data-i18n="wfBuffet">Buffet Lines</button>
+          <button class="pill-tab" data-work-filter="cooking" role="tab" aria-selected="false" data-i18n="wfCooking">Heavy Cooking</button>
+          <button class="pill-tab" data-work-filter="stainless" role="tab" aria-selected="false" data-i18n="wfStainless">Stainless &amp; Mobile</button>
+        </div>
+      </div>
+
+      <div class="works-grid" id="worksGrid">
+        <!-- Populated & smoothly filtered by app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 6: OFFERED SERVICES (CONSULTANCY & AFTER-SALE)
+       ========================================================= -->
+  <section class="section section-white" id="services">
+    <div class="services-top-band">
+      <div class="container services-band-grid reveal">
+        <div>
+          <div class="kicker-pill"><span data-i18n="servKicker">Dedicated Support</span></div>
+          <h2 class="section-title section-title--white"><span data-i18n="servTitle1">OUR OFFERED</span> <span class="text-orange" data-i18n="servTitle2">SERVICES</span></h2>
+          <p class="banner-sub" data-i18n="servSub">
+            Comprehensive technical guidance before installation and dependable engineering care long after handover.
+          </p>
+        </div>
+        <div class="services-quote-box">
+          <h4 data-i18n="servQuoteTitle">The Best Value Comes From Expertise &amp; Reliability.</h4>
+          <p data-i18n="servQuoteSub">Qualified Engineers, Genuine Spare Parts &amp; Budget-Aligned Advice.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="container services-cards-grid reveal">
+      <article class="service-overlap-card">
+        <div class="service-circle-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <h3 data-i18n="serv1Title">Consultancy</h3>
+        <p data-i18n="serv1Desc">
+          We assist in choosing the best equipment that your kitchen requires according to your budget. Our experienced team not only supplies equipment, but also advises you to make the best out of your professional kitchen.
+        </p>
+        <ul class="service-check-list">
+          <li data-i18n="serv1B1">Budget-Aligned Equipment Selection</li>
+          <li data-i18n="serv1B2">Kitchen Workflow Optimization</li>
+          <li data-i18n="serv1B3">Hospitality Specification Advisory</li>
+        </ul>
+      </article>
+
+      <article class="service-overlap-card">
+        <div class="service-circle-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+        </div>
+        <h3 data-i18n="serv2Title">After-Sale Service</h3>
+        <p data-i18n="serv2Desc">
+          Supplying all kinds of spare parts and presenting a special kind of after-sales service through a qualified and trained engineering and technician team to keep your operation running smoothly.
+        </p>
+        <ul class="service-check-list">
+          <li data-i18n="serv2B1">All Kinds of Commercial Spare Parts</li>
+          <li data-i18n="serv2B2">Trained Engineering &amp; Technician Team</li>
+          <li data-i18n="serv2B3">Dedicated Post-Installation Support</li>
+        </ul>
+      </article>
+
+      <aside class="service-orange-cta">
+        <div>
+          <span class="cta-eyebrow" data-i18n="ctaEyebrow">Start Your Project</span>
+          <h3 data-i18n="ctaHeading">Ready to Equip Your Kitchen?</h3>
+          <p data-i18n="ctaDesc">Speak directly with our Hurghada specialists for tailored hospitality quotations and bespoke buffet designs.</p>
+        </div>
+        <div class="cta-phones">
+          <a href="tel:+201556888143">015 56888143</a>
+          <a href="tel:+201227396687">012 27396687</a>
+          <a href="tel:+20653453596">065 / 3453596</a>
+        </div>
+        <a href="tel:+201556888143" class="btn btn-dark btn-full" data-i18n="ctaBtn">Call Us Today</a>
+      </aside>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 7: CONTACT US & INSTANT WHATSAPP QUOTE
+       ========================================================= -->
+  <section class="section section-contact" id="contact">
+    <div class="contact-orange-corner" aria-hidden="true"></div>
+    <div class="container contact-grid reveal">
+      <div class="contact-info-col">
+        <img src="assets/logo-light.png" alt="Shadow Group Logo" class="contact-logo" />
+        <div class="kicker-pill"><span data-i18n="contactKicker">Get In Touch</span></div>
+        <h2 class="section-title section-title--white"><span data-i18n="contactTitle1">CONTACT</span> <span class="text-orange" data-i18n="contactTitle2">US</span></h2>
+        <p class="lead-orange" data-i18n="contactInvite">Feel free to reach out to us for further information!</p>
+
+        <div class="contact-cards-stack">
+          <div class="contact-detail-card">
+            <div class="contact-icon-circle">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="contact-detail-body">
+              <span class="contact-lbl" data-i18n="lblAddress">Address</span>
+              <span class="contact-val" data-i18n="valAddress">187 Al-Nour Street – Al Kawthar – Hurghada, Egypt</span>
+            </div>
+          </div>
+
+          <div class="contact-detail-card">
+            <div class="contact-icon-circle">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div class="contact-detail-body">
+              <span class="contact-lbl" data-i18n="lblMobile">Mobile</span>
+              <div class="contact-links-inline">
+                <a href="tel:+201556888143" class="contact-val-link" dir="ltr">015 56888143</a>
+                <span class="dot-sep">•</span>
+                <a href="tel:+201227396687" class="contact-val-link" dir="ltr">012 27396687</a>
+              </div>
+            </div>
+            <button class="copy-btn" data-copy="01556888143" type="button" data-i18n="copyBtn">Copy</button>
+          </div>
+
+          <div class="contact-detail-card">
+            <div class="contact-icon-circle">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            </div>
+            <div class="contact-detail-body">
+              <span class="contact-lbl" data-i18n="lblLandline">Landline</span>
+              <a href="tel:+20653453596" class="contact-val-link" dir="ltr">065 / 3453596</a>
+            </div>
+            <button class="copy-btn" data-copy="0653453596" type="button" data-i18n="copyBtn">Copy</button>
+          </div>
+
+          <div class="contact-detail-card">
+            <div class="contact-icon-circle">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div class="contact-detail-body">
+              <span class="contact-lbl" data-i18n="lblEmail">Email</span>
+              <a href="mailto:shadowgroup2022@gmail.com" class="contact-val-link" dir="ltr">shadowgroup2022@gmail.com</a>
+            </div>
+            <button class="copy-btn" data-copy="shadowgroup2022@gmail.com" type="button" data-i18n="copyBtn">Copy</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Project Quote Box -> Launches WhatsApp directly -->
+      <div class="contact-form-card">
+        <h3 data-i18n="formTitle">Request a Project Quotation</h3>
+        <p class="form-sub" data-i18n="formSub">Send your project details directly to our sales engineers via WhatsApp or Email.</p>
+
+        <form id="quoteForm" class="quote-form">
+          <div class="form-group">
+            <label for="qName" data-i18n="fNameLbl">Your Name / Property Name</label>
+            <input type="text" id="qName" required data-placeholder-en="e.g. Grand Resort Hurghada" data-placeholder-ar="مثال: منتجع البحر الأحمر - الغردقة" placeholder="e.g. Grand Resort Hurghada" />
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="qType" data-i18n="fTypeLbl">Project Type</label>
+              <select id="qType">
+                <option value="Hotel / Resort" data-i18n="optHotel">Hotel / Resort</option>
+                <option value="Restaurant / Catering" data-i18n="optRest">Restaurant / Catering</option>
+                <option value="Nile Cruise" data-i18n="optCruise">Nile Cruise</option>
+                <option value="Maintenance / Spare Parts" data-i18n="optMaint">Maintenance / Spare Parts</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="qScope" data-i18n="fScopeLbl">Required Scope</label>
+              <select id="qScope">
+                <option value="Bespoke Buffet Counters" data-i18n="optBuffet">Bespoke Buffet Counters</option>
+                <option value="Full Main Kitchen" data-i18n="optMain">Full Main Kitchen</option>
+                <option value="Stainless Fabrication" data-i18n="optSteel">Stainless Fabrication</option>
+                <option value="Ventilation Hoods" data-i18n="optHoods">Ventilation Hoods</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="qMsg" data-i18n="fMsgLbl">Project Details</label>
+            <textarea id="qMsg" rows="3" data-placeholder-en="Tell us about your kitchen or buffet requirements..." data-placeholder-ar="اكتب لنا تفاصيل المشروع أو المعدات المطلوبة..." placeholder="Tell us about your kitchen or buffet requirements..."></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-orange btn-full btn-lg" data-i18n="fSubmitWa">Send via WhatsApp</button>
+            <a href="tel:+201556888143" class="btn btn-dark btn-full btn-lg" data-i18n="fCallDirect">Call Direct: 015 56888143</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <img src="assets/logo-light.png" alt="Shadow Group" style="height:26px;" />
+        <span data-i18n="footerCopy">© Shadow Group — Hotel &amp; Touristic Project Equipment • Hurghada, Egypt</span>
+      </div>
+      <div class="footer-right">
+        <a href="tel:+201556888143" dir="ltr">015 56888143</a>
+        <span>•</span>
+        <a href="tel:+201227396687" dir="ltr">012 27396687</a>
+        <span>•</span>
+        <a href="mailto:shadowgroup2022@gmail.com" dir="ltr">shadowgroup2022@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       FLOATING QUICK-CALL & WHATSAPP ACTION DOCK
+       ========================================================= -->
+  <div class="floating-dock" aria-label="Quick Contact Buttons">
+    <a href="https://wa.me/201556888143" target="_blank" rel="noopener" class="dock-btn dock-btn--wa" aria-label="WhatsApp Shadow Group" title="WhatsApp">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    </a>
+    <a href="tel:+201556888143" class="dock-btn dock-btn--call" aria-label="Call Shadow Group" title="Call 015 56888143">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    </a>
+    <button class="dock-btn dock-btn--top" id="scrollTopBtn" type="button" aria-label="Back to Top">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+  </div>
+
+  <!-- =========================================================
+       INTERACTIVE GESTURE LIGHTBOX (SWIPE, DRAG & ZOOM)
+       ========================================================= -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Image Viewer">
+    <div class="lightbox__backdrop" id="lbBackdrop"></div>
+    <div class="lightbox__chrome">
+      <div class="lightbox__counter" id="lbCounter">01 / 20</div>
+      <div class="lightbox__tools">
+        <button class="lb-btn" id="lbZoom" type="button" aria-label="Toggle Zoom" title="Zoom">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+        </button>
+        <button class="lb-btn" id="lbClose" type="button" aria-label="Close Viewer">&times;</button>
+      </div>
+    </div>
+
+    <button class="lb-nav lb-nav--prev" id="lbPrev" type="button" aria-label="Previous Photo">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+    <button class="lb-nav lb-nav--next" id="lbNext" type="button" aria-label="Next Photo">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
+
+    <div class="lightbox__stage" id="lbStage">
+      <img src="" alt="" id="lbImg" draggable="false" />
+    </div>
+
+    <div class="lightbox__caption-bar">
+      <span id="lbCaption"></span>
+      <span class="lb-hint" data-i18n="lbHint">Swipe, drag, or use arrow keys • Click image to zoom</span>
+    </div>
+  </div>
+
+  <!-- Copy Confirmation Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
